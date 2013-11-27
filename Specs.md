@@ -1,13 +1,13 @@
 Both v3 and v4 boards features:
- * Oil pressure warning light
- * Neutral light
- * EFI warning light
- * Low fuel light
+ * Oil pressure warning light (red)
+ * Neutral light (green)
+ * EFI warning light (yellow)
+ * Low fuel light (blue)
  * Support for displaying the water temp from the the stock water temp sensor
  * Ability to decode error codes from the SV650 ECU *
  * TPS adjustment indicator *
 
-* Note: Normally the 4 digit LED display shows the water temp. To show the TPS indicator or ECU error codes, you’ll need to use a “Suzuki diagnostic tool” (aka a paperclip) to short two wires per the shop manual.
+[*] Note: Normally the 4 digit LED display shows the water temp. To show the TPS indicator or ECU error codes, you’ll need to use a “Suzuki diagnostic tool” (aka a paperclip) to short two wires per the shop manual.
 
 The v3.0 and v4.0 boards have some small differences:
 
