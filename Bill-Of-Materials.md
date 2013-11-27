@@ -17,6 +17,7 @@ Count | Type | Value | Notes
 1|Micro|Teensy 2.0|PJRC
 1|Screw||
 1|Nylon standoff||
+1|Box||
 
 ### Version 4.0 (SMD)
 Count | Type | Value | Notes
@@ -39,6 +40,7 @@ Count | Type | Value | Notes
 1|Micro|Teensy 2.0|PJRC
 1|Screw||
 1|Nylon standoff||
+1|Box||
 
 ### Notes
  * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units
