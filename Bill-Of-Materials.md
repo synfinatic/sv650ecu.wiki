@@ -1,7 +1,8 @@
-### Version 3.0
+### [Version 3.0](http://oshpark.com/shared_projects/abgRapl6)
 
 Count | Type | Value | Notes
 ------|------|-------|------
+1|PCB|v3.0 ECU Board|
 1|Cap|.33uF|EIA3216
 1|Cap|.1uF|EIA3216
 1|LED|Yellow|10mm
@@ -15,9 +16,10 @@ Count | Type | Value | Notes
 1|AMP|174975-2|Connector
 1|Micro|Teensy 2.0|PJRC
 
-### Version 4.0
+### [Version 4.0](http://oshpark.com/shared_projects/1OjesHhI)
 Count | Type | Value | Notes
 ------|------|-------|------
+1|PCB|v4.0 ECU Board|
 1|Cap|.33uF|
 1|Cap|.1uF|
 1|LED|Yellow|10mm
@@ -38,4 +40,5 @@ Count | Type | Value | Notes
  * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units
  * [PJRC](http://www.pjrc.com/store/teensy.html) sells the Teensy 2.0 for $16 + s/h
  * It's really hard to find the AMP 174975-2 connector in non 1000+ quantities.
+ * I had [OshPark](http://www.oshpark.com) fab all my PCB's.  Would recommend you use them too unless you have a fab you already like.
 
