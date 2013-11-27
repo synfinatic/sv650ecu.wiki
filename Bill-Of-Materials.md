@@ -1,8 +1,8 @@
-### [Version 3.0](http://oshpark.com/shared_projects/abgRapl6)
+### Version 3.0 (PTH)
 
 Count | Type | Value | Notes
 ------|------|-------|------
-1|PCB|v3.0 ECU Board|
+1|PCB|[v3.0 ECU Board](http://oshpark.com/shared_projects/abgRapl6)|
 1|Cap|.33uF|EIA3216
 1|Cap|.1uF|EIA3216
 1|LED|Yellow|10mm
@@ -16,10 +16,10 @@ Count | Type | Value | Notes
 1|AMP|174975-2|Connector
 1|Micro|Teensy 2.0|PJRC
 
-### [Version 4.0](http://oshpark.com/shared_projects/1OjesHhI)
+### Version 4.0 (SMD)
 Count | Type | Value | Notes
 ------|------|-------|------
-1|PCB|v4.0 ECU Board|
+1|PCB|[v4.0 ECU Board](http://oshpark.com/shared_projects/1OjesHhI)|
 1|Cap|.33uF|
 1|Cap|.1uF|
 1|LED|Yellow|10mm
