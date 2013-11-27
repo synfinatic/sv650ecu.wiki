@@ -14,7 +14,7 @@ Count | Type | Value | Notes
 1|Power Regulator|LM7805|TO220H
 1|LED Display|Oasis 7seg|eBay
 1|AMP|174975-2|Connector
-1|Micro|Teensy 2.0|PJRC
+1|Micro|Teensy 2.0 + headers|PJRC
 1|Screw||
 1|Nylon standoff||
 1|Box||
@@ -37,14 +37,14 @@ Count | Type | Value | Notes
 1|Power Regulator|LM7805|TO220H
 1|LED Display|Oasis 7seg|eBay
 1|AMP|174975-2|Connector
-1|Micro|Teensy 2.0|PJRC
+1|Micro|Teensy 2.0 + headers|PJRC
 1|Screw||
 1|Nylon standoff||
 1|Box||
 
 ### Notes
  * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units
- * [PJRC](http://www.pjrc.com/store/teensy.html) sells the Teensy 2.0 for $16 + s/h
+ * [PJRC](http://www.pjrc.com/store/teensy_pins.html) sells the Teensy 2.0 + headers for $19 + s/h
  * [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity/174975-2/?qs=CUvIYviUNcSZ2CLQz9CSgQ%3d%3d&gclid=CPr84p-ihLsCFeZ7QgodQAsA-Q) is now selling the the AMP 174975-2 connector in individual units!
  * I had [OshPark](http://www.oshpark.com) fab all my PCB's.  Would recommend you use them too unless you have a fab you already like.
 
