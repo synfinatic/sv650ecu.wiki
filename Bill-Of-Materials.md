@@ -1,0 +1,35 @@
+### Version 3.0
+
+Count | Type | Value | Notes
+------|------|-------|------
+1|Cap|.33uF|EIA3216
+1|Cap|.1uF|EIA3216
+1|LED|Yellow|10mm
+1|LED|Red|10mm
+1|LED|Green|10mm
+1|LED|Blue|5mm
+3|Res|150|PTH
+1|Res|160|PTH
+1|Power Regulator|LM7805|TO220H
+1|LED Display|Oasis 7seg|eBay
+1|AMP|174975-2|Connector
+1|Micro|Teensy 2.0|PJRC
+
+### Version 4.0
+Count | Type | Value | Notes
+------|------|-------|------
+1|Cap|.33uF|
+1|Cap|.1uF|
+1|LED|Yellow|10mm
+1|LED|Red|10mm
+1|LED|Green|10mm
+1|LED|Blue|5mm
+3|Res|150|0805
+1|Res|160|0805
+1|Res|4.7K|0805
+1|Res|1.2K|0805
+1|Zener|BZT52C20-7-F 20V|SOD-323
+1|Power Regulator|LM7805|TO220H
+1|LED Display|Oasis 7seg|eBay
+1|AMP|174975-2|Connector
+1|Micro|Teensy 2.0|PJRC
