@@ -33,3 +33,9 @@ Count | Type | Value | Notes
 1|LED Display|Oasis 7seg|eBay
 1|AMP|174975-2|Connector
 1|Micro|Teensy 2.0|PJRC
+
+### Notes
+ * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units
+ * [http://www.pjrc.com](PJRC) sells the Teensy 2.0 for $16 + s/h
+ * It's really hard to find the AMP 174975-2 connector in non 1000+ quantities.
+
