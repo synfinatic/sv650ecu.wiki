@@ -9,8 +9,8 @@ Count | Type | Value | Notes
 1|LED|Red|10mm
 1|LED|Green|10mm
 1|LED|Blue|5mm
-3|Res|150|PTH
-1|Res|160|PTH
+3|Res|150|1/4w PTH
+1|Res|160|1/4w PTH
 1|Power Regulator|LM7805|TO220H
 1|LED Display|Oasis 7seg|eBay
 1|AMP|174975-2|Connector
