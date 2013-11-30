@@ -1,60 +1,54 @@
+#### Overview
+
+Message format is 8 bytes with 10ms gap between each byte and 30ms gap between messages.   The final byte is a CRC using the algorithm over the first 7 bytes of the message:
+
 ```c
-/*
- *  2c c8 80 08 40 00 00 44 [10ms] CRC OK
- *  2c c0 00 00 00 00 00 14 [9ms] CRC OK
- *  2c c8 80 00 00 00 00 8c [10ms] CRC OK 
- *
- *  Dealer Mode:
- *  2c da 80 08 40 00 00 32 [10ms] CRC OK
- *  DA = 11011010
- *  80 = 10000000
- *  08 = 00001000
- *  04 = 00000100
- *
- *  2c da 80 08 40 00 00 32 [10ms] CRC OK
- *
- */
+byte check_sum = 0;
+for (int x = 0; x <= 6; x++) {
+    check_sum = check_sum + sbytes[x];
+}
+check_sum = 256 - check_sum;
+```
 
-/*
-Message Decode: 
+#### Message Decode: 
 
-temp is 10 bits (0-1023), all of byte 0 and top two of byte 1
-ecm_serial_byte[0] = temp >> 2
-ecm_serial_byte[1].7 = temp.1
-ecm_serial_byte[1].6 = temp.0
+```c
+byte ecm_message[8];
 
-ecm_serial_byte[1].5 = C43 'Undefined for SV650
-ecm_serial_byte[1].4 = dealer_mode
-ecm_serial_byte[1].2 = Adj_TPS_1
-ecm_serial_byte[1].1 = Adj_TPS_0
-ecm_serial_byte[1].0 = C42_IG_Switch
+// temp is 10 bits (0-1023), all of byte 0 and top two of byte 1
+ecm_message[0] = temp >> 2
+ecm_message[1].7 = temp.1
+ecm_message[1].6 = temp.0
 
-ecm_serial_byte[2].7 = C41_FP_Relay
-ecm_serial_byte[2].4 = C33_FI_2
-ecm_serial_byte[2].3 = C32_FI_1
-ecm_serial_byte[2].2 = C31_GPS
-ecm_serial_byte[2].1 = C25_IG_Coil_2
-ecm_serial_byte[2].0 = C24_IG_Coil_1
+ecm_message[1].5 = C43 'Undefined for SV650
+ecm_message[1].4 = Dealer Mode
+ecm_message[1].2 = Adjust TPS 1
+ecm_message[1].1 = Adjust TPS 0
+ecm_message[1].0 = C42 Ignition Switch
 
-ecm_serial_byte[3].7 = C23_TOS
-ecm_serial_byte[3].6 = C22_CAM 'Not used on SV650
-ecm_serial_byte[3].5 = C21_IATS
-ecm_serial_byte[3].4 = C15_ECTS
-ecm_serial_byte[3].3 = C14_TPS
-ecm_serial_byte[3].2 = C13_IAP
-ecm_serial_byte[3].1 = C12_CKP
-ecm_serial_byte[3].0 = C11 'Undefined for SV650
+ecm_message[2].7 = C41 Fuel Pump Relay
+ecm_message[2].4 = C33 Fuel Injector 2
+ecm_message[2].3 = C32 Fuel Injector 1
+ecm_message[2].2 = C31 Gear Position Sensor
+ecm_message[2].1 = C25 Ignition Coil 2
+ecm_message[2].0 = C24 Ignition Coil 1
 
+ecm_message[3].7 = C23 Tip Over Sensor
+ecm_message[3].6 = C22 CAM position sensor 'Not used on SV650
+ecm_message[3].5 = C21 Intake Air Temp Sensor
+ecm_message[3].4 = C15 Engine Coolant Temp Sensor
+ecm_message[3].3 = C14 Throttle Position Sensor
+ecm_message[3].2 = C13 Intake Air Pressure 
+ecm_message[3].1 = C12 Crank Position Sensor
+ecm_message[3].0 = C11 'Undefined for SV650
 
-ecm_serial_byte[4].7 = C49_PAIR
-ecm_serial_byte[4].6 = C29_STPS
-ecm_serial_byte[4].5 = C28_STVA
-ecm_serial_byte[4].3 = C44 'Undefined for SV650
+ecm_message[4].7 = C49 PAIR Valve
+ecm_message[4].6 = C29 Secondary Throttle Position Sensor
+ecm_message[4].5 = C28 Secondary Throttle Valve Actuator
+ecm_message[4].3 = C44 'Undefined for SV650
 
-ecm_serial_byte[5] = 0 // unused
-ecm_serial_byte[6] = 0 // unused
+ecm_message[5] = 0 Unused Byte
+ecm_message[6] = 0 Unused Byte
 
-ecm_serial_byte[7] = CRC
-
- */
+ecm_message[7] = CRC
 ```
