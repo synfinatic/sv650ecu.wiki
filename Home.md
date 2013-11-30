@@ -1,4 +1,6 @@
-Welcome to the sv650ecu wiki!
+#### Welcome to the sv650ecu wiki!
 
- * [Bill Of Materials](wiki/Bill-Of-Materials)
  * [Specifications](wiki/Specs)
+ * [Board Specs](wiki/Specs) 
+ * [Bill Of Materials](wiki/Bill-Of-Materials)
+
