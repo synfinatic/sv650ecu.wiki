@@ -3,11 +3,12 @@
 Message format is 8 bytes with 10ms gap between each byte and 30ms gap between messages.   The final byte is a CRC using the algorithm over the first 7 bytes of the message:
 
 ```c
+byte ecm_message[8];
 byte check_sum = 0;
 for (int x = 0; x <= 6; x++) {
-    check_sum = check_sum + sbytes[x];
+    check_sum = check_sum + ecm_message[x];
 }
-check_sum = 256 - check_sum;
+ecm_message[7] = 256 - check_sum;
 ```
 
 #### Message Decode: 
