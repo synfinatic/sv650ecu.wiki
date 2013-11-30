@@ -20,7 +20,7 @@ ecm_message[0] = temp >> 2
 ecm_message[1].7 = temp.1
 ecm_message[1].6 = temp.0
 
-ecm_message[1].5 = C43 'Undefined for SV650
+ecm_message[1].5 = C43 Undefined for SV650
 ecm_message[1].4 = Dealer Mode
 ecm_message[1].2 = Adjust TPS 1
 ecm_message[1].1 = Adjust TPS 0
@@ -34,18 +34,18 @@ ecm_message[2].1 = C25 Ignition Coil 2
 ecm_message[2].0 = C24 Ignition Coil 1
 
 ecm_message[3].7 = C23 Tip Over Sensor
-ecm_message[3].6 = C22 CAM position sensor 'Not used on SV650
+ecm_message[3].6 = C22 Undefined for SV650
 ecm_message[3].5 = C21 Intake Air Temp Sensor
 ecm_message[3].4 = C15 Engine Coolant Temp Sensor
 ecm_message[3].3 = C14 Throttle Position Sensor
 ecm_message[3].2 = C13 Intake Air Pressure 
 ecm_message[3].1 = C12 Crank Position Sensor
-ecm_message[3].0 = C11 'Undefined for SV650
+ecm_message[3].0 = C11 Undefined for SV650
 
 ecm_message[4].7 = C49 PAIR Valve
 ecm_message[4].6 = C29 Secondary Throttle Position Sensor
 ecm_message[4].5 = C28 Secondary Throttle Valve Actuator
-ecm_message[4].3 = C44 'Undefined for SV650
+ecm_message[4].3 = C44 Undefined for SV650
 
 ecm_message[5] = 0 Unused Byte
 ecm_message[6] = 0 Unused Byte
