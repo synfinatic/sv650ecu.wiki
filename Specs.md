@@ -1,4 +1,4 @@
-Both v3 and v4 boards features:
+Both [v3](http://oshpark.com/shared_projects/abgRapl6) and [v4](http://oshpark.com/shared_projects/1OjesHhI) boards features:
  * Oil pressure warning light (red)
  * Neutral light (green)
  * EFI warning light (yellow)
