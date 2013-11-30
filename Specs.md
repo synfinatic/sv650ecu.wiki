@@ -1,5 +1,5 @@
-### Features
-Both [v3](http://oshpark.com/shared_projects/abgRapl6) and [v4](http://oshpark.com/shared_projects/1OjesHhI) boards features:
+### Board Features
+Both v3 and v4 boards features:
  * Oil pressure warning light (red)
  * Neutral light (green)
  * EFI warning light (yellow)
@@ -15,6 +15,15 @@ The v3.0 and v4.0 boards have some small differences:
  1. v3 is all through hole (PTH) while v4 has some SMD parts.
  1. v4 adds circuit for detecting bike battery voltage 
  1. v4 adds a solder pad for the LM7805 to improve vibration resistance (Note: I highly recommend you glue the LM7805 to the PCB on the v3 board as vibration may cause metal fatigue and cause the part to break.)
+
+### Ordering the PCB's
+
+You can order the boards directly from OshPark if you don't have your own PCB fabrication house:
+
+ * [Version 3](http://oshpark.com/shared_projects/abgRapl6)
+ * [Version 4](http://oshpark.com/shared_projects/1OjesHhI)
+
+### PCB's
 
 #### v3 PCB Front 
 
