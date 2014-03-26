@@ -43,7 +43,7 @@ Count | Type | Value | Notes
 1|Enclosure|JM-22|PacTech
 
 ### Notes
- * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units
+ * Search for "New Oasis 4/D 4 Digit LED Display Alphanumeric 7 Segment RED .75 x 2.00in" on eBay for the LED display.  Should be ~$10 for 10 units.  More information about these displays can be [found here](http://gtbtech.com/?p=528).
  * [PJRC](http://www.pjrc.com/store/teensy_pins.html) sells the Teensy 2.0 + headers for $19 + s/h
  * [Mouser](http://www.mouser.com/ProductDetail/TE-Connectivity/174975-2/?qs=CUvIYviUNcSZ2CLQz9CSgQ%3d%3d&gclid=CPr84p-ihLsCFeZ7QgodQAsA-Q) is now selling the the AMP 174975-2 connector in individual units!
  * I had [OshPark](http://www.oshpark.com) fab all my PCB's.  Would recommend you use them too unless you have a fab you already like.
