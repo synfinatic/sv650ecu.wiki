@@ -13,7 +13,7 @@ Count | Type | Value | Notes
 1|Res|160|1/4w PTH
 1|Power Regulator|LM7805|TO220H
 1|LED Display|Oasis 7seg|eBay
-1|AMP|174975-2|Connector
+1|AMP|174975-2|Wiring harness connector
 1|Micro|Teensy 2.0 + headers|PJRC
 1|0-80 screw|91772A054|McMaster Carr
 1|Nylon standoff|96110A089|McMaster Carr
@@ -33,10 +33,10 @@ Count | Type | Value | Notes
 1|Res|160|0805
 1|Res|4.7K|0805
 1|Res|1.2K|0805
-1|Zener|BZT52C20-7-F 20V|SOD-323
+1|Zener|4.7V|SOD-123
 1|Power Regulator|LM7805|TO220H
 1|LED Display|Oasis 7seg|eBay
-1|AMP|174975-2|Connector
+1|AMP|174975-2|Wiring harness connector
 1|Micro|Teensy 2.0 + headers|PJRC
 1|0-80 screw|91772A054|McMaster Carr
 1|Nylon standoff|96110A089|McMaster Carr
