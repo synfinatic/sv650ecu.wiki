@@ -20,6 +20,7 @@ Count | Type | Value | Notes
 1|Enclosure|JM-22|PacTech
 
 ### Version 4.0 (SMD)
+**Warning:** The v4 boards are not ready for prime time yet.  I don't recommend anyone use them right now.
 Count | Type | Value | Notes
 ------|------|-------|------
 1|PCB|[v4.0 ECU Board](http://oshpark.com/shared_projects/1OjesHhI)|
