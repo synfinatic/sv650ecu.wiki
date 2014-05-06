@@ -53,3 +53,5 @@ ecm_message[6] = 0 Unused Byte
 
 ecm_message[7] = CRC
 ```
+
+Note: Above info taken from [TeeRiver's post here](http://www.svrider.com/forum/showthread.php?t=155623) with additional help from [Ati](http://www.sv-ati.de/).
