@@ -35,18 +35,18 @@ ecm_message[2].1 = C25 Ignition Coil 2
 ecm_message[2].0 = C24 Ignition Coil 1
 
 ecm_message[3].7 = C23 Tip Over Sensor
-ecm_message[3].6 = C22 Undefined for SV650
+ecm_message[3].6 = C22 Intake Air Pressure Sensor on SV1000
 ecm_message[3].5 = C21 Intake Air Temp Sensor
 ecm_message[3].4 = C15 Engine Coolant Temp Sensor
 ecm_message[3].3 = C14 Throttle Position Sensor
 ecm_message[3].2 = C13 Intake Air Pressure 
 ecm_message[3].1 = C12 Crank Position Sensor
-ecm_message[3].0 = C11 Undefined for SV650
+ecm_message[3].0 = C11 Cam Shaft Sensor on SV1000
 
 ecm_message[4].7 = C49 PAIR Valve
 ecm_message[4].6 = C29 Secondary Throttle Position Sensor
 ecm_message[4].5 = C28 Secondary Throttle Valve Actuator
-ecm_message[4].3 = C44 Undefined for SV650
+ecm_message[4].3 = C44 Lambda (O2) Sensor on SV1000
 
 ecm_message[5] = 0 Unused Byte
 ecm_message[6] = 0 Unused Byte
