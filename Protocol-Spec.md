@@ -21,7 +21,7 @@ ecm_message[0] = temp >> 2
 ecm_message[1].7 = temp.1
 ecm_message[1].6 = temp.0
 
-ecm_message[1].5 = C43 Undefined for SV650
+ecm_message[1].5 = C43 Undefined. (just padding)
 ecm_message[1].4 = Dealer Mode
 ecm_message[1].2 = Adjust TPS 1
 ecm_message[1].1 = Adjust TPS 0
@@ -51,7 +51,7 @@ ecm_message[4].3 = C44 Lambda (O2) Sensor on SV1000
 ecm_message[5] = 0 Unused Byte
 ecm_message[6] = 0 Unused Byte
 
-ecm_message[7] = CRC
+ecm_message[7] = CRC (see above)
 ```
 
-Note: Above info taken from [TeeRiver's post here](http://www.svrider.com/forum/showthread.php?t=155623) with additional help from [Ati](http://www.sv-ati.de/).
+Note: Most of the above info taken from [TeeRiver's post here](http://www.svrider.com/forum/showthread.php?t=155623) with additional help from [Ati](http://www.sv-ati.de/) for the SV1000 codes.
