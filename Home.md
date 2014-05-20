@@ -8,8 +8,7 @@
 
 ##### v4.6
 This was a **major** update which fixes all know bugs (many which are severe) and improves the 
-protection of the circuit.  Just released to OshPark on 5/19/2014 so I won't be able to
-test it until they arrive.
+protection of the circuit.  Just ordered from [OshPark](http://oshpark.com) on 5/19/2014 so I won't be able to test it until they arrive (about 2 weeks).
  * Switch to Murata 5V switching regulator.
     * LM7805 was overheating with heavy use of LED display in latest code
  * Add power MOSFET for reverse polarity protection
