@@ -1,23 +1,20 @@
 ### Board Features
-Both v3 and v4 boards features:
+Both v3.0 and v4.6 boards features:
  * Oil pressure warning light (red)
  * Neutral light (green)
  * EFI warning light (yellow)
- * ~~Low fuel light (blue)~~ **
  * Support for displaying the water temp from the the stock water temp sensor
  * Ability to decode error codes from the SV650 ECU *
  * TPS adjustment indicator *
 
-[*] Note: Normally the 4 digit LED display shows the water temp. To show the TPS indicator or ECU error codes, you’ll need to use a “Suzuki diagnostic tool” (aka a paperclip) to short two wires per the shop manual.
-
-[**] Note: Due to a design error, the Low Fuel Light indicator does not work!
-
-The v3.0 and v4.0 boards have some small differences:
-
- 1. v3 is all through hole (PTH) while v4 has some SMD parts.
- 1. v4 adds circuit for detecting bike battery voltage 
- 1. v4 adds a solder pad for the LM7805 to improve vibration resistance (Note: I highly recommend you glue the LM7805 to the PCB on the v3 board as vibration may cause metal fatigue and cause the part to break.)
-
+v4.6 boards add:
+ * Low fuel level warning light (does not work on v3.0 board)
+ * Button for switching between display modes
+ * Battery voltage monitoring
+ * Improved power regulation (v3.0 boards can overheat with extended use of the LED display)
+ * Switch from through hole (PTH) to surface mount (SMD) components
+ * Improved circuit protection for reverse voltage and over current
+ 
 ### Ordering the PCB's
 
 You can order the boards directly from OshPark if you don't have your own PCB fabrication house:
