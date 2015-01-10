@@ -23,7 +23,7 @@ The v3.0 and v4.0 boards have some small differences:
 You can order the boards directly from OshPark if you don't have your own PCB fabrication house:
 
  * [Version 3](http://oshpark.com/shared_projects/abgRapl6)
- * [Version 4](http://oshpark.com/shared_projects/1OjesHhI)
+ * [Version 4](http://oshpark.com/shared_projects/dJyeZ50h)
 
 ### PCB's
 
@@ -35,7 +35,7 @@ You can order the boards directly from OshPark if you don't have your own PCB fa
 ![v3-back](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v3-back-small.png?m=1385793281)
 
 #### v4 PCB Front
-![v4-front](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v4-front-small.png?m=1385793287)
+![v4-front](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v46-top.png?m=1420874324)
 
 #### v4 PCB Back
-![v4-back](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v4-back-small.png?m=1385793282)
+![v4-back](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v46-bottom.png?m=1420874324)
