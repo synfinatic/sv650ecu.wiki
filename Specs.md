@@ -19,20 +19,20 @@ v4.6 boards add:
 
 You can order the boards directly from OshPark if you don't have your own PCB fabrication house:
 
- * [Version 3](http://oshpark.com/shared_projects/abgRapl6)
- * [Version 4](http://oshpark.com/shared_projects/dJyeZ50h)
+ * [Version 3.0](http://oshpark.com/shared_projects/abgRapl6)
+ * [Version 4.6](http://oshpark.com/shared_projects/dJyeZ50h)
 
 ### PCB's
 
-#### v3 PCB Front 
+#### v3.0 PCB Front 
 
 ![v3-front](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v3-front-small.png?m=1385793281)
 
-#### v3 PCB Back
+#### v3.0 PCB Back
 ![v3-back](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v3-back-small.png?m=1385793281)
 
-#### v4 PCB Front
+#### v4.6 PCB Front
 ![v4-front](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v46-top.png?m=1420874324)
 
-#### v4 PCB Back
+#### v4.6 PCB Back
 ![v4-back](http://synfin.net/gallery3/var/resizes/Duzucati/ECU-Decoder/v46-bottom.png?m=1420874324)
