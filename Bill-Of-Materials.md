@@ -19,11 +19,11 @@ Count | Type | Value | Notes
 1|Nylon standoff|96110A089|McMaster Carr
 1|Enclosure|JM-22|PacTech
 
-### Version 4.6 (SMD)
+### Version 4.7 (SMD)
 
 Count | Type | Value | Notes | Part
 ------|------|-------|-------|-----
-1|PCB|[v4.6 ECU Board](http://oshpark.com/shared_projects/dJyeZ50h)|
+1|PCB|[v4.7 ECU Board](https://oshpark.com/shared_projects/RuXcobh9)|
 2|Cap|10uF|0805|C1,C2
 1|LED|Yellow|10mm|D4
 1|LED|Red|10mm|D1
@@ -34,7 +34,7 @@ Count | Type | Value | Notes | Part
 5|Res|13.3K|0805|R6,R9,R11,R13,R15
 4|Res|30K|0805|R7,R8,R10,R12
 1|Res|82 5W|0.9Axial|R5
-1|Zener|10V|SOD-323|D5
+1|Zener|10V|SOD-123|D5
 1|TVS Diode 15V|SMAJ15|||D6
 1|N-CH MOSFET|IRLML6344|SOT23|Q1
 1|Power Regulator|OKI-78SR||U$2
