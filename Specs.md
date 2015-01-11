@@ -1,5 +1,5 @@
 ### Board Features
-Both v3.0 and v4.6 boards features:
+Both v3.0 and v4.7 boards features:
  * Oil pressure warning light (red)
  * Neutral light (green)
  * EFI warning light (yellow)
@@ -7,7 +7,7 @@ Both v3.0 and v4.6 boards features:
  * Ability to decode error codes from the SV650 ECU *
  * TPS adjustment indicator *
 
-v4.6 boards add:
+v4.7 boards add:
  * Low fuel level warning light (does not work on v3.0 board)
  * Button for switching between display modes
  * Battery voltage monitoring
@@ -19,8 +19,8 @@ v4.6 boards add:
 
 You can order the boards directly from OshPark if you don't have your own PCB fabrication house:
 
- * [Version 3.0](http://oshpark.com/shared_projects/abgRapl6)
- * [Version 4.6](http://oshpark.com/shared_projects/dJyeZ50h)
+ * [Version 3.0](https://oshpark.com/shared_projects/abgRapl6)
+ * [Version 4.7](https://oshpark.com/shared_projects/RuXcobh9)
 
 ### PCB's
 
