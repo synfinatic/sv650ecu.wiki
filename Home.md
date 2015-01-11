@@ -6,6 +6,9 @@
 
 #### Board Revisions
 
+##### v4.7
+ * Change footprint of D5 to be a SOD-123 for easier soldering
+
 ##### v4.6
 This was a **major** update which fixes all know bugs (many which are severe) and improves the 
 protection of the circuit.  Just ordered from [OshPark](http://oshpark.com) on 5/19/2014 so I won't be able to test it until they arrive (about 2 weeks).
