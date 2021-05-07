@@ -35,7 +35,7 @@ Count | Type | Value | Notes | Part
 4|Res|30K|0805|R7,R8,R10,R12
 1|Res|82 5W|0.9Axial|R5
 1|Zener|10V|SOD-123|D5
-1|TVS Diode 15V|SMAJ15A|||D6
+1|TVS Diode 15V|SMAJ15A|SMA|D6
 1|N-CH MOSFET|IRLML6344|SOT23|Q1
 1|Power Regulator|OKI-78SR-5/1.5-W36H-C||U$2
 1|LED Display|Oasis 7seg|eBay|U$1
